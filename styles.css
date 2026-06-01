@@ -1,0 +1,144 @@
+body{
+    margin: 0;
+    font-family: sans-serif; 
+
+}
+
+.nav_header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+.nav_header a{
+    text-decoration: none;
+    color: black;
+}
+
+.nav_header ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding-left: 700px;
+}
+
+.container_logo{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.container_logo img{
+    width: 16px;
+    height: 16px;
+}
+
+.button_buyTickets{
+    background-color: rgb(111, 193, 29);
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 7px;
+}
+
+main{
+    margin: 0 auto;
+    width: 960px;
+
+}
+
+.banner{
+    height: 480px;
+    background-image: url(img/banner.png);
+    background-size: cover;
+    background-position: center;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: aliceblue;
+}
+
+.banner a{
+    text-decoration: none;
+    color: black;
+    background-color: rgb(111, 193, 29);
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 7px;
+    margin-top: 15px;
+}
+
+.banner h1{
+    font-size: 40px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.container_containers section{
+    padding: 30px 0;
+}
+
+.container_containers h2{
+
+}
+
+.container_cards{
+    display: flex;
+    gap: 20px;
+}
+
+.card{
+    width: 301px;
+    padding: 18px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+}
+
+.card img{
+    width: 40px;
+    height: 40px;
+}
+
+.container_planYourVisit img{
+    width: 24px;
+    height: 24px;
+}
+
+.second_button{
+    text-decoration: none;
+    color: black;
+    background-color: rgb(111, 193, 29);
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 7px;
+    margin-top: 15px;   
+    width: 90px;
+    display: flex;
+    justify-content: center;
+}
+
+.container_second_button{
+    display: flex;
+    justify-content: center;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+    color: #999999;
+}
+
+.nav_footer ul {
+    list-style: none;
+    display: flex;
+    gap: 250px;
+}
+
+.nav_footer a {
+    text-decoration: none;
+    color: black;
+}
